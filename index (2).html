@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Новым 2027 Годом!</title>
+  <link rel="stylesheet" href="pr4.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme-toggle" class="hidden-input">
+  <input type="checkbox" id="party-toggle" class="hidden-input">
+
+  <div class="scene">
+    <!-- Новогоднее звёздное небо, луна и северное сияние -->
+    <div class="stars"></div>
+    <div class="moon"></div>
+    <div class="aurora"></div>
+    <!-- Большие нарядные ёлки на заднем фоне -->
+    <div class="big-trees">
+      <div class="big-tree bt-left">
+        <div class="bt-star">⭐</div>
+        <div class="bt-lights"></div>
+      </div>
+      <div class="big-tree bt-right">
+        <div class="bt-star">⭐</div>
+        <div class="bt-lights"></div>
+      </div>
+    </div>
+
+
+    <!-- Новогодняя гирлянда -->
+    <div class="garland">
+      <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
+      <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
+      <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
+    </div>
+
+    <!-- Свисающие сверху новогодние игрушки -->
+    <div class="hanging-decor">
+      <div class="hang h1"><span>🎄</span></div>
+      <div class="hang h2"><span>🔔</span></div>
+      <div class="hang h3"><span>🎁</span></div>
+      <div class="hang h4"><span>⭐</span></div>
+    </div>
+
+    <!-- Бегущие зимние животные -->
+    <div class="animals">
+      <div class="runner sleigh"><span>🛷</span><span>🦌</span><span>🦌</span></div>
+      <div class="runner bear"><span>🐻‍❄️</span></div>
+      <div class="runner penguin"><span>🐧</span></div>
+      <div class="runner rabbit"><span>🐇</span></div>
+      <div class="runner fox"><span>🦊</span></div>
+    </div>
+
+    <!-- Зимний лес, сугробы и подарки под ёлками -->
+    <div class="ground">
+      <div class="hill hill-1"></div>
+      <div class="hill hill-2"></div>
+      <div class="tree t1 star"><i class="orn"></i></div>
+      <div class="tree t2"><i class="orn"></i></div>
+      <div class="tree t3 star"><i class="orn"></i></div>
+      <div class="tree t4"><i class="orn"></i></div>
+      <div class="tree t5 star"><i class="orn"></i></div>
+      <div class="tree t6"><i class="orn"></i></div>
+      <div class="gifts">🎁 🧸 🎁</div>
+    </div>
+
+    <!-- Непрерывный снег и 4 залпа салюта -->
+    <div class="snow"></div>
+    <div class="firework fw1"></div>
+    <div class="firework fw2"></div>
+    <div class="firework fw3"></div>
+    <div class="firework fw4"></div>
+
+    <!-- Рождественские венки по бокам -->
+    <div class="wreath wreath-left"><span class="bow">🎀</span></div>
+    <div class="wreath wreath-right"><span class="bow">🎀</span></div>
+
+    <!-- Главная карточка -->
+    <main class="card">
+      <div class="branch branch-left">🌿</div>
+      <div class="branch branch-right">🌿</div>
+
+      <div class="badge">✨ HAPPY NEW YEAR 2027 ✨</div>
+      <h1>С Новым Годом!</h1>
+      <p class="subtitle">До боя курантов осталось совсем немного. Загадывай желание!</p>
+
+      <div class="timer">
+        <div class="unit">
+          <div class="window">
+            <div class="reel d-reel">
+              <span>09</span><span>08</span><span>07</span><span>06</span><span>05</span>
+              <span>04</span><span>03</span><span>02</span><span>01</span><span>00</span>
+            </div>
+          </div>
+          <span class="lbl">Дней</span>
+        </div>
+
+        <div class="unit">
+          <div class="window">
+            <div class="reel h-reel">
+              <span>07</span><span>06</span><span>05</span><span>04</span><span>03</span><span>02</span>
+              <span>01</span><span>00</span><span>23</span><span>22</span><span>21</span><span>20</span>
+              <span>19</span><span>18</span><span>17</span><span>16</span><span>15</span><span>14</span>
+              <span>13</span><span>12</span><span>11</span><span>10</span><span>09</span><span>08</span>
+            </div>
+          </div>
+          <span class="lbl">Часов</span>
+        </div>
+
+        <div class="unit">
+          <div class="window">
+            <div class="reel m-reel">
+              <span>17</span><span>16</span><span>15</span><span>14</span><span>13</span><span>12</span>
+              <span>11</span><span>10</span><span>09</span><span>08</span><span>07</span><span>06</span>
+              <span>05</span><span>04</span><span>03</span><span>02</span><span>01</span><span>00</span>
+              <span>59</span><span>58</span><span>57</span><span>56</span><span>55</span><span>54</span>
+              <span>53</span><span>52</span><span>51</span><span>50</span><span>49</span><span>48</span>
+              <span>47</span><span>46</span><span>45</span><span>44</span><span>43</span><span>42</span>
+              <span>41</span><span>40</span><span>39</span><span>38</span><span>37</span><span>36</span>
+              <span>35</span><span>34</span><span>33</span><span>32</span><span>31</span><span>30</span>
+              <span>29</span><span>28</span><span>27</span><span>26</span><span>25</span><span>24</span>
+              <span>23</span><span>22</span><span>21</span><span>20</span><span>19</span><span>18</span>
+            </div>
+          </div>
+          <span class="lbl">Минут</span>
+        </div>
+
+        <div class="unit">
+          <div class="window">
+            <div class="reel s-reel">
+              <span>59</span><span>58</span><span>57</span><span>56</span><span>55</span><span>54</span>
+              <span>53</span><span>52</span><span>51</span><span>50</span><span>49</span><span>48</span>
+              <span>47</span><span>46</span><span>45</span><span>44</span><span>43</span><span>42</span>
+              <span>41</span><span>40</span><span>39</span><span>38</span><span>37</span><span>36</span>
+              <span>35</span><span>34</span><span>33</span><span>32</span><span>31</span><span>30</span>
+              <span>29</span><span>28</span><span>27</span><span>26</span><span>25</span><span>24</span>
+              <span>23</span><span>22</span><span>21</span><span>20</span><span>19</span><span>18</span>
+              <span>17</span><span>16</span><span>15</span><span>14</span><span>13</span><span>12</span>
+              <span>11</span><span>10</span><span>09</span><span>08</span><span>07</span><span>06</span>
+              <span>05</span><span>04</span><span>03</span><span>02</span><span>01</span><span>00</span>
+            </div>
+          </div>
+          <span class="lbl">Секунд</span>
+        </div>
+      </div>
+
+      <div class="game">
+        <p class="game-title">🎄 Выбери свой шар предсказаний на 2027:</p>
+        <input type="radio" name="ball" id="b1" class="hidden-input">
+        <input type="radio" name="ball" id="b2" class="hidden-input">
+        <input type="radio" name="ball" id="b3" class="hidden-input">
+        <input type="radio" name="ball" id="b4" class="hidden-input">
+
+        <div class="balls">
+          <label for="b1" class="ball c1">🔮</label>
+          <label for="b2" class="ball c2">💖</label>
+          <label for="b3" class="ball c3">💎</label>
+          <label for="b4" class="ball c4">🚀</label>
+        </div>
+
+        <div class="wishes">
+          <p class="w w0">Нажми на любой шар, чтобы узнать предсказание!</p>
+          <p class="w w1">🔮 В 2027 году исполнится твоя самая заветная мечта!</p>
+          <p class="w w2">💖 Год принесёт яркие эмоции, любовь и крутых людей!</p>
+          <p class="w w3">💎 Тебя ждёт мощный финансовый рост и приятные бонусы!</p>
+          <p class="w w4">🚀 Все твои идеи и проекты выстрелят на максимум!</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label for="theme-toggle" class="btn btn-1">⚡ Сменить неон</label>
+        <label for="party-toggle" class="btn btn-2">🎆 Запустить салют</label>
+      </div>
+
+      <div class="secret">
+        <p>✨ Пусть 2027 год сияет ярче неона и дарит счастье каждый день! ✨</p>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
